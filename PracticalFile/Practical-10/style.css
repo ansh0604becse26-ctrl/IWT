@@ -1,0 +1,31 @@
+
+/* External CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    width: 80%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+}
+
+.external-box {
+    background-color: #e8f5e9;
+    color: #225522;
+    padding: 15px;
+    border: 1px solid #8bc48b;
+    font-size: 18px;
+}
