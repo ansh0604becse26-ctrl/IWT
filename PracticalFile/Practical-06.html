@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Form Validation</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            color: #263238;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 28px;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label, legend {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #bdc7d1;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        fieldset {
+            border: 1px solid #bdc7d1;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 18px;
+        }
+
+        .choice {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin: 7px 15px 7px 0;
+            font-weight: normal;
+        }
+
+        button {
+            padding: 12px 22px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-right: 8px;
+        }
+
+        .submit-btn {
+            background-color: #17365d;
+            color: white;
+        }
+
+        .reset-btn {
+            background-color: #e0e5eb;
+            color: #263238;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #555;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration Portal</h1>
+        <p>Chitkara University | Rajpura, Punjab</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Registration Form</h2>
+        <p>Complete all required fields correctly.</p>
+
+        <form action="#" method="post">
+
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required
+                    pattern="[A-Za-z ]{3,40}"
+                    minlength="3"
+                    maxlength="40"
+                    title="Enter 3 to 40 letters and spaces."
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Create a password"
+                    required
+                    minlength="8"
+                    maxlength="20"
+                    title="Password must contain 8 to 20 characters."
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input
+                    type="number"
+                    id="age"
+                    name="age"
+                    placeholder="Enter your age"
+                    min="16"
+                    max="30"
+                    required
+                    title="Age must be between 16 and 30."
+                >
+            </div>
+
+            <fieldset>
+                <legend>Gender</legend>
+
+                <label class="choice">
+                    <input type="radio" name="gender" value="Male" required>
+                    Male
+                </label>
+
+                <label class="choice">
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+
+                <label class="choice">
+                    <input type="radio" name="gender" value="Other">
+                    Other
+                </label>
+            </fieldset>
+
+            <div class="form-group">
+                <label for="course">Select Course</label>
+
+                <select id="course" name="course" required>
+                    <option value="" selected disabled>Choose your course</option>
+                    <option value="BTech CSE">B.Tech Computer Science and Engineering</option>
+                    <option value="BTech IT">B.Tech Information Technology</option>
+                    <option value="BCA">Bachelor of Computer Applications</option>
+                    <option value="MCA">Master of Computer Applications</option>
+                </select>
+            </div>
+
+            <fieldset>
+                <legend>Areas of Interest</legend>
+
+                <label class="choice">
+                    <input type="checkbox" name="interest" value="Web Development">
+                    Web Development
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="interest" value="Artificial Intelligence">
+                    Artificial Intelligence
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="interest" value="Cyber Security">
+                    Cyber Security
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox" name="interest" value="Data Science">
+                    Data Science
+                </label>
+            </fieldset>
+
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea
+                    id="address"
+                    name="address"
+                    rows="4"
+                    maxlength="200"
+                    placeholder="Enter your address"
+                ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Register</button>
+            <button type="reset" class="reset-btn">Reset</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Student Registration Portal | Chitkara University</p>
+    </footer>
+
+</body>
+</html>
