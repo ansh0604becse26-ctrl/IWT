@@ -1,82 +1,34 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Profile</title>
-
-    <style>
-        /* Element selector */
-        p {
-            color: #444;
-            font-size: 17px;
-        }
-
-        /* Class selector */
-        .highlight {
-            background-color: #fff2cc;
-            padding: 10px;
-        }
-
-        /* ID selector */
-        #main-heading {
-            color: darkred;
-            text-align: center;
-        }
-
-        /* Attribute selector */
-        input[type="text"] {
-            border: 2px solid steelblue;
-            padding: 8px;
-        }
-
-        /* Combined selector */
-        .content p {
-            line-height: 1.8;
-        }
-
-        /* Specificity demonstration */
-        p {
-            color: blue;
-        }
-
-        #special {
-            color: green;
-        }
-
-        /* Inheritance */
-        .parent {
-            color: purple;
-            font-family: Arial, sans-serif;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Verdana, sans-serif; color: #2c3e50; }       /* inherited */
+    h1, h2 { color: #1f618d; }                                       /* grouping */
+    p { color: gray; }                                               /* element */
+    .info { background: #eaf2f8; padding: 10px; margin: 10px 0; }    /* class */
+    #name { color: darkred; font-size: 28px; }                       /* ID */
+    p.info { color: green; }                                         /* combined */
+    #name.info { color: purple; }                                    /* higher specificity */
+    div.card > p { font-style: italic; }                             /* child */
+    h2 + p { font-weight: bold; }                                    /* adjacent sibling */
+    .card p span { color: orange; }                                  /* descendant */
+    input[type="text"] { border: 2px solid teal; padding: 5px; }     /* attribute */
+    a[href^="https"] { color: crimson; }                             /* attribute starts-with */
+  </style>
 </head>
-
 <body>
-
-    <h1 id="main-heading">CSS Selectors</h1>
-
-    <div class="content">
-        <p>This paragraph uses an element selector.</p>
-
-        <p class="highlight">
-            This paragraph uses a class selector.
-        </p>
-
-        <p id="special">
-            This paragraph demonstrates ID selector specificity.
-        </p>
-    </div>
-
-    <h2>Attribute Selector</h2>
-    <label for="student-name">Enter your name:</label>
-    <input type="text" id="student-name" placeholder="Your name">
-
-    <h2>Inheritance Example</h2>
-    <div class="parent">
-        <p>This paragraph inherits the font family and text colour from its parent.</p>
-    </div>
-
+  <h1 id="name" class="info">Ansh Mittal</h1>
+  <h2>Basic Details</h2>
+  <p>Roll No: 2610990604 | Group: G1</p>
+  <div class="card">
+    <p class="info">Course: B.E. CSE, <span>1st Semester</span></p>
+    <p>Interest: <span>Program development</span></p>
+  </div>
+  <p style="color: blue;">Inline style wins over every selector above.</p>
+  <label>Nickname: <input type="text"></label>
+  <p><a href="https://www.chitkara.edu.in">Visit College</a></p>
 </body>
 </html>
