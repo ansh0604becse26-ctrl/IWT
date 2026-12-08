@@ -1,1 +1,184 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily News</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f3f5;
+        }
+
+        header {
+            background-color: #14213d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        nav {
+            background-color: #fca311;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #14213d;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #e5e5e5;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .container h2 {
+            color: #14213d;
+        }
+
+        .news-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .news-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #fca311;
+        }
+
+        .news-card h3 {
+            color: #14213d;
+        }
+
+        .news-card p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .category {
+            color: #e85d04;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #14213d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 900px) {
+            .news-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .news-container {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Your Daily Source of Information</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#national">National</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+    </nav>
+
+    <div class="container" id="home">
+
+        <h2>Top Stories</h2>
+
+        <div class="news-container">
+
+            <div class="news-card" id="national">
+                <p class="category">National</p>
+                <h3>Education and Learning</h3>
+                <p>Education continues to play an important role in building opportunities for students and developing new skills.</p>
+            </div>
+
+            <div class="news-card" id="technology">
+                <p class="category">Technology</p>
+                <h3>Growing World of Technology</h3>
+                <p>New developments in technology are changing the way people communicate, work and access information.</p>
+            </div>
+
+            <div class="news-card" id="sports">
+                <p class="category">Sports</p>
+                <h3>Sports and Fitness</h3>
+                <p>Sports encourage teamwork, discipline and physical fitness among people of all age groups.</p>
+            </div>
+
+            <div class="news-card">
+                <p class="category">Science</p>
+                <h3>Discoveries in Science</h3>
+                <p>Scientific research helps us understand the world and develop solutions to everyday challenges.</p>
+            </div>
+
+            <div class="news-card">
+                <p class="category">Business</p>
+                <h3>Business and Economy</h3>
+                <p>Businesses contribute to economic development by creating opportunities and introducing new services.</p>
+            </div>
+
+            <div class="news-card">
+                <p class="category">Environment</p>
+                <h3>Protecting Our Environment</h3>
+                <p>Reducing waste and conserving natural resources are important steps towards a cleaner environment.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Daily News | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
