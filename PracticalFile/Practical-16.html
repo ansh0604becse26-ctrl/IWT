@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creative Studio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3f0ff;
+        }
+
+        header {
+            background-color: #512da8;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .card {
+            width: 220px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+            transition: transform 0.5s, background-color 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            background-color: #ede7f6;
+        }
+
+        .rotate-box {
+            width: 100px;
+            height: 100px;
+            background-color: #ff7043;
+            margin: 40px auto;
+            transition: transform 1s;
+        }
+
+        .rotate-box:hover {
+            transform: rotate(45deg);
+        }
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background-color: #26a69a;
+            margin: 40px auto;
+            animation: moveBox 3s infinite alternate;
+        }
+
+        @keyframes moveBox {
+            from {
+                transform: translateX(-100px);
+                background-color: #26a69a;
+            }
+
+            to {
+                transform: translateX(100px);
+                background-color: #512da8;
+            }
+        }
+
+        footer {
+            background-color: #512da8;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Creative Studio</h1>
+        <p>Explore Creative Designs and Effects</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Creating attractive and user-friendly websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>Graphic Design</h3>
+                <p>Designing creative graphics and illustrations.</p>
+            </div>
+
+            <div class="card">
+                <h3>Photography</h3>
+                <p>Capturing moments through creative photography.</p>
+            </div>
+
+        </div>
+
+        <h2>Hover to Rotate</h2>
+        <div class="rotate-box"></div>
+
+        <h2>Animated Box</h2>
+        <div class="animated-box"></div>
+
+    </div>
+
+    <footer>
+        <p>Creative Studio | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
+
